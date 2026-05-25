@@ -1,47 +1,47 @@
 Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Jhoimar David Copete Arroyo
+Fecha:24/05/2026
+Nombre de la rama: Jhoimar_Copete
 
 Responde con tus propias palabras.
 
 1. ¿Qué es Express?
 
-Respuesta:
+Respuesta: Express es un framework de Node.js que facilita la creación de servidores y aplicaciones web
 
 2. ¿Qué diferencia básica hay entre Node.js y Express?
 
-Respuesta:
+Respuesta: Node.js es el entorno que permite ejecutar JavaScript en el servidor, mientras que Express es una herramienta que funciona sobre Node.js
 
 3. ¿Qué hace el comando npm install express?
 
-Respuesta:
+Respuesta: Este comando descarga e instala Express en el proyecto para poder usar sus funciones y herramientas.
 
 4. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: El comando npm start inicia la aplicación
 
 5. ¿Qué es una ruta en Express?
 
-Respuesta:
+Respuesta: Una ruta es una dirección o camino dentro de la aplicación que define qué acción debe realizar el servidor cuando recibe una solicitud específica.
 
 6. ¿Para qué usamos una ruta GET?
 
-Respuesta:
+Respuesta: La ruta GET se utiliza para solicitar y obtener información del servidor sin modificar los datos.
 
 7. ¿Para qué usamos una ruta POST?
 
-Respuesta:
+Respuesta: La ruta POST se usa para enviar datos al servidor y normalmente crear o guardar información.
 
 8. ¿Qué significa req en una ruta?
 
-Respuesta:
+Respuesta: req significa request o solicitud, y contiene toda la información que el usuario envía al servidor.
 
 9. ¿Qué significa res en una ruta?
 
-Respuesta:
+Respuesta: res significa response o respuesta, y sirve para enviar información o respuestas desde el servidor al usuario.
 
 10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
 
-Respuesta:
+Respuesta: Express puede ayudarnos a crear plataformas o aplicaciones de comunicación comunitaria, como foros, chats o sistemas de información, porque permite manejar usuarios, mensajes y datos de manera organizada y rápida.
